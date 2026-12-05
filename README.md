@@ -36,6 +36,7 @@
 - [Tax Foundation](https://taxfoundation.org/data/all/global/) — International tax data and comparisons.
 - [OECD Tax Database](https://www.oecd.org/tax/tax-policy/tax-database/) — Official tax rates by country.
 - [NordicExpat Tax Calculators](https://nordicexpat.com/tools) — Free income-tax and benefit calculators for Denmark, Sweden, Norway, and Finland.
+- [Taxovate Portugal Tax Calculators](https://taxovate.pt/calculators) — Free 2026 Portugal tax calculators (IRS, net salary, Recibos Verdes, Social Security, IMT, IMI, capital gains) in 5 languages.
 
 ## Health Insurance
 
