@@ -57,6 +57,7 @@
 - [**Berlin, Germany**](https://relomap.app/destinations/berlino-germania) — ReloMap Score: 88/100, Rent €1,314/mo, Safety 55/100
 - [**Porto, Portugal**](https://relomap.app/destinations/porto-portogallo) — ReloMap Score: 86/100, Rent €1,105/mo, Safety 66/100
 - [**Prague, Czech Republic**](https://relomap.app/destinations/praga-repubblica-ceca) — ReloMap Score: 85/100, Rent €900/mo, Safety 76/100
+- [Cyprus Sorted Research-Trip Planner](https://cyprussorted.com/guides/cyprus-relocation-research-trip) — Free Cyprus scouting-trip guide and printable worksheet for checking everyday routines, housing questions, and unresolved decisions before relocating.
 
 ### Asia
 - [**Bangkok, Thailand**](https://relomap.app/destinations/bangkok-tailandia) — ReloMap Score: 91/100, Rent €573/mo, Safety 62/100
