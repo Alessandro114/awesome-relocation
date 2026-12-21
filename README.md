@@ -42,6 +42,7 @@
 - [SafetyWing](https://safetywing.com/?referenceID=26525115) — Nomad health insurance starting at $45/month. Global coverage.
 - [Cigna Global](https://www.cigna.com/individuals-families/health-insurance/global/) — Premium international health insurance.
 - [World Nomads](https://www.worldnomads.com/) — Travel insurance for short-term stays.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Free, no-registration multilingual healthcare directory and reference platform for Vietnam expats: 134,700+ clinics, hospitals, and 5,900+ BHYT public health insurance facilities across 15 languages, plus 60 clinical calculators and 2026 Vietnam PIT/BHXH salary tools.
 
 ## Banking & Finance
 
