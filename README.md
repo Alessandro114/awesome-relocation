@@ -68,6 +68,7 @@
 ### Americas
 - [**Mexico City, Mexico**](https://relomap.app/destinations/citta-del-messico-messico) — ReloMap Score: 84/100, Rent €750/mo, Safety 35/100
 - [**Medellín, Colombia**](https://relomap.app/destinations/medellin-colombia) — ReloMap Score: 86/100, Rent €577/mo, Safety 42/100
+- [Canada One Newcomer Guides (Toronto)](https://github.com/canaone-ca/canada-one) — Free guides in English and Russian for the first weeks in Canada: housing, jobs, health care, transit and avoiding scams. Offline PDF, CC BY 4.0.
 
 ### Middle East
 - [**Dubai, UAE**](https://relomap.app/destinations/dubai-emirati-arabi) — ReloMap Score: 90/100, Rent €1,991/mo, Safety 84/100
